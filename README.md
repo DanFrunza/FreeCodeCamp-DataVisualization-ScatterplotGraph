@@ -80,4 +80,4 @@ npm run deploy
 
 ## Demo
 
-I will add the demo link here later.
+[https://danfrunza.me/FreeCodeCamp-DataVisualization-ScatterplotGraph/](https://danfrunza.me/FreeCodeCamp-DataVisualization-ScatterplotGraph/)
